@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareConnect | Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CareConnect</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="doctors.html">Our Doctors</a>
+            <a href="book.html" class="active">Book Appointment</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Schedule Your Visit</h2>
+        <section class="card">
+            <form id="bookingForm">
+                <input type="text" id="name" placeholder="Patient Full Name" required>
+                <input type="date" id="date" required>
+                <select id="department">
+                    <option value="" disabled selected>Select Department</option>
+                    <option value="General">General Physician</option>
+                    <option value="Cardiology">Cardiology</option>
+                    <option value="Pediatrics">Pediatrics</option>
+                </select>
+                <button type="submit" class="btn">Confirm Booking</button>
+            </form>
+            <div id="receipt" class="receipt-box" style="display: none;">
+                <h3>✅ Appointment Confirmed!</h3>
+                <p><strong>Patient Name:</strong> <span id="r-name"></span></p>
+                <p><strong>Department:</strong> <span id="r-dept"></span></p>
+                <p><strong>Date:</strong> <span id="r-date"></span></p>
+            </div>
+        </section>
+    </main>
+
+    <a href="tel:+919876543210" class="emergency-btn">
+        Emergency Helpline
+    </a>
+
+    <script src="script.js"></script> 
+</body>
+</html>
